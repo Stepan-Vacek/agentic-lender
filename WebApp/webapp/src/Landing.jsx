@@ -1,5 +1,6 @@
 import { MyFooter, MyHeader } from "./Reusables";
 import IndividualFile from "./IndividualFile";
+import { getDTI, getRisk } from "./functions"
 
 export default function Landing(user, setlogged, files, setFiles, window, setWindow, lock, setLock, shock, setShock, staticWindow, setStaticWindow) {
 
@@ -24,8 +25,8 @@ export default function Landing(user, setlogged, files, setFiles, window, setWin
         <div class="pipeline_file" onClick={() => setWindows(file)}>
             <h2>{file.name} [{file.id}]</h2>
             <h3 style={{ color: 'red', fontWeight: 'bold' }} >{file.status}</h3>
-            <p class="dti">DTI: {file.debt_to_income}%</p>
-            <p class="risk" style={{ color: file.risk_level === "Very Low" ? 'green' : 'red' }}>Risk: {file.risk_level}</p>
+            <p class="dti">DTI: {getDTI(file)}%</p>
+            <p class="risk" style={{ color: file.risk_level === "Very Low" ? 'green' : 'red' }}>Risk: {getRisk(getDTI(file))}</p>
             <small>{file.date_filed}</small>
         </div>
     )
