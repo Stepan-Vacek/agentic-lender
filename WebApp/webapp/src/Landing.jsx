@@ -4,14 +4,6 @@ import { getDTI, getRisk } from "./functions"
 
 export default function Landing(user, setLogged, files, setFiles, window, setWindow, lock, setLock, shock, setShock, staticWindow, setStaticWindow) {
 
-    if (lock === false) {
-        if (user.type === "broker") {
-            setFiles(files.filter(file => file.assigned_broker === user.id))
-        }
-        setShock(0)
-        setLock(true)
-    }
-
     // These are colours that correspond to different risk classes, for easy ID
     let colorsDict = {};
     colorsDict["Very Low"] = "ForestGreen";

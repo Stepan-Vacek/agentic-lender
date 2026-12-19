@@ -30,6 +30,10 @@ export default function App() {
     // shock (stress test console)
     const [shock, setShock] = useState(null);
 
+    function isAssigned(obj) {
+        return obj.assigned_broker === user.id;
+    }
+
 
     useEffect(() => {
         if (logged) {
@@ -37,13 +41,40 @@ export default function App() {
                 fetch("/mortgage_records", { method: 'GET' })
                     .then(response => response.json())
                     .then(data => {
-                        setFiles(data)
+                        if (user.type === "broker") {
+                            var filtered = data.filter(isAssigned)
+                            setFiles(filtered)   
+                        }
+                        setShock(0)
                     });
             } catch (e) {
                 alert(JSON.stringify(e))
             }
         }
     }, [logged]);
+
+    //useEffect(() => {
+    //    try {
+    //        fetch("/web_users", {
+    //            method: 'POST',
+    //            headers: { 'Content-Type': 'application/json' },
+    //            body: JSON.stringify({
+    //                company: "ALS Brokers p.l.c.",
+    //                email: "eva.grimsdottir@als.brokers.ie",
+    //                fname: "Eva",
+    //                lname: "Grimsdottir",
+    //                hash: "$2a$12$ykbs/m2iGZyMRCrzFJXjRuZQww9yJzYu8ArW8gVV3wIkieAQjGYJm",
+    //                id: "egrimmsdottir",
+    //                title: "Ms.",
+    //                type: "broker"
+    //            })
+    //        })
+    //        alert("SENT")
+    //    }
+    //    catch (e) {
+    //        alert(JSON.stringify(e))
+    //    }
+    //})
 
     const getCookie = (name) => {
         const value = `; ${document.cookie}`;
