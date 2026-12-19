@@ -9,12 +9,12 @@ import uuid
 from pathlib import Path
 import sys
 sys.path.insert(0, '/home/api4gpgp/mortgage-agents')
-from run_all import run_all_agents
 JOBS_DIR = Path("/home/api4gpgp/mortgage-agents/jobs")
 JOBS_DIR.mkdir(exist_ok=True)
 
 # defines the connection with the real time database in firebase
-cred = credentials.Certificate("credentials.json")
+CRED_DIR = Path("/home/api4gpgp/agentic-lender/WebApp/backend/credentials.json")
+cred = credentials.Certificate(CRED_DIR)
 firebase = firebase_admin.initialize_app(cred)
 db = firestore.client()
 #creates a local host instance of the flask
