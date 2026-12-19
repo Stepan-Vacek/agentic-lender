@@ -32,20 +32,20 @@
     margin-right: 40px;
 }
 
-#clear_button {
-    clear: right;
+.clears {
+    clear: both;
 }
 
 button {
     margin-top: 10px;
-    outline: 1px solid var(--accent);
+    outline: 1px solid darkgray;
     width: 160px;
     height: 40px;
     border-radius: 2px;
 }
 
     button:hover {
-        background: #737373
+        background: gainsboro;
     }
 
     button:focus {
@@ -71,11 +71,6 @@ form {
 
 #pipeline > * {
     display: block;
-    margin-top: 25px;
-}
-
-#pipeline > *:first-child {
-    margin-top: 0px;
 }
 
 .pipeline_file {
@@ -171,6 +166,46 @@ footer {
     width: 1200px;
     border-radius: 5px;
     overflow: auto;
+}
+
+#main_info_panel {
+    float: left;
+    width: 50%;
+    padding: 10px;
+    height: 300px;
+    border: 1px solid lightgray;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#big_file {
+    width: 60%;
+}
+
+#house_info_panel {
+    float: right;
+    width: 50%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#dti_risk_panel {
+    clear: both;
+    padding: 10px;
+    border: 1px solid lightgray;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 #breakdown_table {

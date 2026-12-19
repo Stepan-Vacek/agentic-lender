@@ -43,7 +43,10 @@ export default function App() {
                     .then(data => {
                         if (user.type === "broker") {
                             var filtered = data.filter(isAssigned)
-                            setFiles(filtered)   
+                            setFiles(filtered)
+                        }
+                        else {
+                            setFiles(data)
                         }
                         setShock(0)
                     });

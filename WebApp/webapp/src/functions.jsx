@@ -4,18 +4,8 @@
  * @returns DTI, debt-to-income ratio
  */
 export function getDTI(window) {
-    var debts_total = 0;
-    var incomes_total = 0;
 
-    window.debts.map(item => {
-        debts_total += parseInt(item.debt_value);
-    })
-
-    window.incomes.map(item => {
-        incomes_total += parseInt(item.income_value);
-    })
-
-    return ((debts_total / incomes_total) * 100).toFixed(2).toString();
+    return ((window.debt / window.income) * 100).toFixed(2).toString();
 }
 
 /**

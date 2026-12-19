@@ -31,9 +31,7 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
     function onApplyShock(e) {
         e.preventDefault();
         var windowCopy = structuredClone(staticWindow);
-        windowCopy.debts.map(debt => (
-            debt.debt_value = (debt.debt_value / CURRENT_AVG_INTEREST_RATE) * (CURRENT_AVG_INTEREST_RATE + (shock * 0.001))
-        ))
+        windowCopy.debt = (windowCopy.debt / CURRENT_AVG_INTEREST_RATE) * (CURRENT_AVG_INTEREST_RATE + (shock * 0.001));
         setWindow(windowCopy);
     }
 
