@@ -8,6 +8,10 @@
     padding-top: 25px;
 }
 
+#welcome {
+    margin-top: 20px;
+}
+
 #content {
     display: flex;
     flex-direction: column;
@@ -22,16 +26,26 @@
     color: #FF5D42;
 }
 
+#sign_off_button {
+    color: white;
+    float: right;
+    margin-right: 40px;
+}
+
+#clear_button {
+    clear: right;
+}
+
 button {
     margin-top: 10px;
     outline: 1px solid var(--accent);
     width: 160px;
     height: 40px;
-    border-radius: 5px;
+    border-radius: 2px;
 }
 
     button:hover {
-        background: #EDEDED
+        background: #737373
     }
 
     button:focus {
@@ -43,6 +57,61 @@ form {
     padding: 30px;
 }
 
+.risk {
+    float: right;
+    margin-right: 20px;
+    clear: right;
+}
+
+.dti {
+    float: right;
+    font-size: 1.3em;
+    margin-right: 18px;
+}
+
+#pipeline > * {
+    display: block;
+    margin-top: 25px;
+}
+
+#pipeline > *:first-child {
+    margin-top: 0px;
+}
+
+.pipeline_file {
+    position: relative;
+    padding: 15px;
+    height: 200px;
+    border-left: 25px solid white;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+}
+
+    .pipeline_file:hover {
+        cursor: pointer;
+        background-color: #EDEDED;
+    }
+
+    .pipeline_file > small {
+        margin-left: 15px;
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .pipeline_file > h2 {
+        clear: left;
+        float: left;
+        margin-left: 15px;
+    }
+
+    .pipeline_file > h3 {
+        clear: left;
+        float: left;
+        margin-left: 25px;
+    }
+
 form input {
         outline: 1px solid var(--accent);
         border-radius: 2px;
@@ -52,16 +121,21 @@ form input {
 }
 
 header h1 {
-    font-size: 25px;
+    font-size: 30px;
     color: white;
+}
+
+#my_header button, #my_header h1 {
+    margin-top: 20px;
+    margin-bottom: 10px;
 }
 
 #my_header {
     background-color: black;
     padding-top: 5px;
     padding-bottom: 15px;
+    margin-bottom: 20px;
 }
-
 
 footer {
     bottom: 0;
@@ -72,10 +146,12 @@ footer {
     height: 88px;
     border-top: 1px solid var(--border);
     padding-top: 25px;
+    padding-bottom: 50px;
 }
 
 #center {
   display: flex;
+  clear: both;
   flex-direction: column;
   gap: 25px;
   place-content: center;
@@ -95,17 +171,6 @@ footer {
     width: 1200px;
     border-radius: 5px;
     overflow: auto;
-}
-
-.pipeline_file {
-    padding: 15px;
-    height: 200px;
-    border: 1px solid black;
-}
-
-.pipeline_file:hover {
-    cursor: pointer;
-    background-color: #EDEDED;
 }
 
 #breakdown_table {

@@ -30,17 +30,20 @@ export default function App() {
     // shock (stress test console)
     const [shock, setShock] = useState(null);
 
+
     useEffect(() => {
-        try {
-            fetch("/mortgage_records", { method: 'GET' })
-                .then(response => response.json())
-                .then(data => {
-                    setFiles(data)
-                });
-        } catch (e) {
-            alert(JSON.stringify(e))
+        if (logged) {
+            try {
+                fetch("/mortgage_records", { method: 'GET' })
+                    .then(response => response.json())
+                    .then(data => {
+                        setFiles(data)
+                    });
+            } catch (e) {
+                alert(JSON.stringify(e))
+            }
         }
-    }, []);
+    }, [logged]);
 
     const getCookie = (name) => {
         const value = `; ${document.cookie}`;

@@ -11,7 +11,25 @@ export function MyFooter() {
     )
 }
 
-export function MyHeader() {
+export function LogOffHeader({ set }) {
+
+    function handleLogOff(set) {
+        set(false);
+    }
+
+    return (
+        <header id="my_header">
+            <button id="sign_off_button" onClick={
+                () => { handleLogOff(set); }
+            }>Sign Out</button>
+            <h1>* AGENTIC LENDER</h1>
+            <div id="clear_button"></div>
+        </header>
+    )
+}
+
+
+export function SimpleHeader() {
 
     return (
         <header id="my_header">
@@ -19,3 +37,4 @@ export function MyHeader() {
         </header>
     )
 }
+
