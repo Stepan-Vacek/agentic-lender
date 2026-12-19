@@ -19,21 +19,35 @@ export default function Landing(user, setLogged, files, setFiles, window, setWin
         setStaticWindow(file)
     }
 
-    const list = files.map(file =>
-        <div key={file.id} class="pipeline_file" style={{ borderLeftColor: colorsDict[file.risk_level] }} onClick={() => setWindows(file)}>
+    const list = files.map(file => {
+        const dti = getDTI(file);
+        const risk = getRisk(dti);
+        return (<div key={file.id} class="pipeline_file" style={{ borderLeftColor: colorsDict[file.risk_level] }} onClick={() => setWindows(file)}>
             <h3 style={{ color: 'red', fontWeight: 'bold' }} >{file.status}</h3>
             <h2>{file.name} [{file.id}]</h2>
-            <p class="dti" >DTI: {getDTI(file)}%</p>
-            <p class="risk" style={{ color: colorsDict[file.risk_level] }}>Risk: {getRisk(getDTI(file))}</p>
+            <p class="dti" >DTI: {dti}%</p>
+            <p class="risk" style={{ color: colorsDict[risk] }}>Risk: {risk}</p>
             <small>{file.date_filed}</small>
-        </div>
+        </div>)
+    }
+
     )
     if (window === null) {
+
+        const d = new Date();
+        let hour = d.getHours();
+        let greeting;
+
+        if (hour > 5 && hour < 12) greeting = "Morning"
+        else if (hour >= 12 && hour < 17) greeting = "Afternoon"
+        else greeting = "Evening"
+        
+
         return (
             <div>
                 <LogOffHeader set={setLogged} />
                 <section id="center">
-                    <h1 id="welcome">Good Afternoon, {user.title} {user.lname}!</h1>
+                    <h1 id="welcome">Good {greeting}, {user.title} {user.lname}!</h1>
                     <h2>You have {files.length} file{files.length != 1 ? "s" : ""}.</h2>
                     <div id="pipeline">
                         {list}

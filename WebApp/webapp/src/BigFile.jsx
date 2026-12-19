@@ -59,9 +59,19 @@ function BigFile({ object }) {
         <div id="big_file">
             <h2>CASE ID: {object.id}</h2>
             <h2>Name on File: {object.name}</h2>
-            <h2>Asking Price: &euro;{object.asking_price.toLocaleString()}</h2>
-            <h2>AI Vaulated Price: &euro;{object.ai_valuated_price.toLocaleString()}</h2>
+            <h2>Expressed Loan Amount: &euro;{object.loan_amount.toLocaleString()}</h2>
+            <h2>Expressed Term: {object.mortgage_term}</h2>
             <br></br>
+            <div>
+                <h2>House Information</h2>
+                <p>Property Name: {object.property.property_name}</p>
+                <p>County: {object.property.county}</p>
+                <p>Bedrooms: {object.property.bedroom_count}</p>
+                <p>Bathrooms: {object.property.bathroom_count}</p>
+                <p>Square Footage: {object.property.square_footage} m<sup>2</sup></p>
+                <p>Type: {object.property.property_type}</p>
+                <p>BER Rating: {object.property.ber_rating}</p>
+            </div>
             <div>
                 <table align="center" id="breakdown_table">
                     <tbody>
@@ -75,6 +85,7 @@ function BigFile({ object }) {
                         </tr>
                     </tbody>
                 </table>
+                <small>Additional Living Expenses: &euro;{object.living_expenses.toLocaleString()}</small>
                 <small>Risk Level: {getRisk(dti)}</small>
             </div>
         </div>
