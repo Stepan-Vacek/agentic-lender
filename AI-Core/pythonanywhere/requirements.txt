@@ -1,0 +1,6 @@
+crewai[litellm]
+crewai-tools
+python-dotenv
+pandas
+scikit-learn==1.9.1
+joblib
