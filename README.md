@@ -25,3 +25,8 @@ The system will consist of a mobile app and web app, as well as a back-end datab
 - Database will contain all data relevant to the project, including user profiles, document metadata, broker assignments, real-time application states. Part of this scope is also loan tokenization contract, and cryptographic hash of various important files (final credit memo, valuation data, underwriter approval) onto blockchain, deployed using Hardhat/Anvil to a EVM test-net.
 
 - AI scope will include a Machine Learning algorithm for property valuation, and agentic AIs for affordability, valuation, market/macro research & underwriter strategies. There will be at least two LLM APIs with a locally hosted LLM via Ollama.
+
+# Link:
+Below is just a link to the space on HuggingFace where the UI for the TRM is visible. This is what we decided to do as our bonus features. 
+
+- https://huggingface.co/spaces/ConorStack/ValuationRegressionModel
