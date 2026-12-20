@@ -2,8 +2,9 @@
 import { MyFooter, LogOffHeader } from "./Reusables";
 import BigFile from "./BigFile";
 import AIButton from "./AIButton";
+import AuditPack from "./AuditPack";
 
-export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user) {
+export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating) {
 
     // Stress Testing related
 
@@ -11,6 +12,9 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
         document.getElementById("stress_sidebar").style.width = "20%";
         document.getElementById("center").style.width = "80%";
         document.getElementById("center").style.marginLeft = "250px";
+        if (document.getElementById("eval_button")) {
+            document.getElementById("eval_button").setAttribute("disabled", "disabled");
+        }
 
     }
 
@@ -18,6 +22,9 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
         document.getElementById("stress_sidebar").style.width = "0";
         document.getElementById("center").style.width = "100%";
         document.getElementById("center").style.marginLeft = "0";
+        if (document.getElementById("eval_button")) {
+            document.getElementById("eval_button").removeAttribute("disabled");
+        }
     }
 
     const CURRENT_AVG_INTEREST_RATE = 3.5;
@@ -45,10 +52,9 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
         }
     }
 
-
     return (
         <div id="content">
-            <LogOffHeader set={setLogged} />
+            <LogOffHeader set={setLogged} isOff={generating} />
             <div>
                 <div id="stress_sidebar" style={{ width: '0%' }} >
                     <button type="button" className="closebtn" onClick={closeNav}>&times;</button>
@@ -63,13 +69,14 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
                     </div>
                 </div>
                 <section id="center">
-                    <button className="backButton" onClick={
+                    <button disabled={generating}  className="backButton" onClick={
                         () => { setWindow(null); closeNav(); }
                     }>&larr; Back</button>
                     <h2 style={{ fontWeight: 'bold' }}>Loan Application Details</h2>
                     <BigFile object={window} />
-                    <AIButton user={user} />
-                    <button className="button" className="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
+                    <AIButton user={user} file={window} setGenerating={setGenerating} generating={generating} />
+                    <AuditPack user={user} file={window} />
+                    <button disabled={generating} className="button" className="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
                     <MyFooter />
                 </section>
             </div>

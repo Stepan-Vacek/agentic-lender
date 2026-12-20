@@ -11,7 +11,7 @@ export function MyFooter() {
     )
 }
 
-export function LogOffHeader({ set }) {
+export function LogOffHeader({ set, isOff }) {
 
     function handleLogOff(set) {
         set(false);
@@ -19,7 +19,7 @@ export function LogOffHeader({ set }) {
 
     return (
         <header id="my_header">
-            <button id="sign_off_button" onClick={
+            <button disabled={isOff} id="sign_off_button" onClick={
                 () => { handleLogOff(set); }
             }>Sign Out</button>
             <h1>* AGENTIC LENDER</h1>

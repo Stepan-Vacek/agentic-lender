@@ -63,10 +63,44 @@ form {
     clear: right;
 }
 
-.dti {
-    float: right;
-    font-size: 1.3em;
-    margin-right: 18px;
+#eval_button {
+    background: salmon;
+    width: 220px;
+    height: 70px;
+    color: maroon;
+}
+
+    #eval_button:hover {
+        background: lightsalmon;
+        cursor: pointer;
+    }
+
+    #eval_button:disabled {
+        background: gray;
+        color: silver;
+    }
+
+    #eval_button:disabled:hover {
+        cursor: default;
+    }
+
+    .dti {
+        float: right;
+        font-size: 1.3em;
+        margin-right: 18px;
+    }
+
+button:disabled {
+    background: gray;
+    color: silver;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button:disabled:hover {
+    cursor: default;
 }
 
 #pipeline {
@@ -209,6 +243,14 @@ footer {
     align-items: center;
 }
 
+#ai_overview_area {
+    width: 70%;
+    max-height: 200px;
+    border: 1px solid lightgray;
+    padding: 5px;
+    overflow-x: scroll;
+}
+
 #breakdown_table {
     border: 2px solid black;
 }
@@ -226,6 +268,19 @@ footer {
     #breakdown_table tr td {
         padding: 2px 5px 2px 5px;
         border: 1px solid black;
+    }
+
+#download-link {
+    margin: 10px;
+    padding-top: 10px;
+    text-align: center;
+    outline: 1px solid darkgray;
+    width: 300px;
+    height: 50px;
+    border-radius: 2px;
+}
+    #download-link:hover {
+        background: gainsboro;
     }
 
 #stress_sidebar {

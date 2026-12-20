@@ -19,31 +19,32 @@ export default defineConfig(({ mode }) => {
         base: './',
         server: {
             proxy: {
+                '/api/mortgage-assessment': {
+                    target: 'https://api4gpgp.pythonanywhere.com/',
+                    changeOrigin: true,
+                    configure: (proxy, options) => {
+                        options.auth = `${apiUsername}:${apiPassword}`;
+                    },
+                },
                 '/client': {
                     target: 'https://api4gpgp.pythonanywhere.com/',
                     changeOrigin: true,
                     configure: (proxy, options) => {
-                        const username = apiUsername;
-                        const password = apiPassword;
-                        options.auth = `${username}:${password}`;
+                        options.auth = `${apiUsername}:${apiPassword}`;
                     },
                 },
                 '/mortgage_records': {
                     target: 'https://api4gpgp.pythonanywhere.com/',
                     changeOrigin: true,
                     configure: (proxy, options) => {
-                        const username = apiUsername;
-                        const password = apiPassword;
-                        options.auth = `${username}:${password}`;
+                        options.auth = `${apiUsername}:${apiPassword}`;
                     },
                 },
                 '/web_users': {
                     target: 'https://api4gpgp.pythonanywhere.com/',
                     changeOrigin: true,
                     configure: (proxy, options) => {
-                        const username = apiUsername;
-                        const password = apiPassword;
-                        options.auth = `${username}:${password}`;
+                        options.auth = `${apiUsername}:${apiPassword}`;
                     },
                 }
             },

@@ -2,10 +2,10 @@ import { MyFooter, LogOffHeader } from "./Reusables";
 import IndividualFile from "./IndividualFile";
 import { getDTI, getRisk } from "./functions"
 
-export default function Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow) {
+export default function Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow, generating, setGenerating) {
 
     
-    if (window === null) {
+    if (!window) {
 
         const d = new Date();
         let hour = d.getHours();
@@ -17,7 +17,7 @@ export default function Landing(user, setLogged, files, window, setWindow, shock
 
         // These are colours that correspond to different risk classes, for easy ID
         let colorsDict = {};
-        colorsDict["Very Low"] = "ForestGreen";
+        colorsDict["Very Low"] = "LimeGreen";
         colorsDict["Low"] = "SeaGreen";
         colorsDict["Medium-Low"] = "Olive";
         colorsDict["Medium"] = "SaddleBrown";
@@ -29,8 +29,6 @@ export default function Landing(user, setLogged, files, window, setWindow, shock
             setWindow(file)
             setStaticWindow(file)
         }
-
-
 
         const list = files.map(file => {
             const dti = getDTI(file);
@@ -47,7 +45,7 @@ export default function Landing(user, setLogged, files, window, setWindow, shock
 
         return (
             <div>
-                <LogOffHeader set={setLogged} />
+                <LogOffHeader set={setLogged} isOff={false} />
                 <section id="center">
                     <h1 id="welcome">Good {greeting}, {user.title} {user.lname}!</h1>
                     <h2>You have {files.length} file{files.length != 1 ? "s" : ""}.</h2>
@@ -59,7 +57,7 @@ export default function Landing(user, setLogged, files, window, setWindow, shock
             </div>
         )
     } else {
-        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user);
+        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating);
     }
 
 }

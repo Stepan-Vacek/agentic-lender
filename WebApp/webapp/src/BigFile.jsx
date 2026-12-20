@@ -24,6 +24,7 @@ function BigFile({ object }) {
                     <p><b>Square Footage</b>: {object.property.square_footage} m<sup>2</sup></p>
                     <p><b>Type</b>: {object.property.property_type}</p>
                     <p><b>BER Rating</b>: {object.property.ber_rating}</p>
+                    <p><b>Asking Price</b>: &euro;{object.property.asking_price.toLocaleString()}</p>
                 </div>
                 <div id="dti_risk_panel">
                     <table id="breakdown_table">

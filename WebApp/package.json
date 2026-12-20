@@ -2,8 +2,6 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mui/material": "^9.5.0",
-    "@mui/x-charts": "^9.18.1",
     "@react-pdf/renderer": "^4.9.2",
     "@tailwindcss/vite": "^4.3.5",
     "argon2": "^0.45.2",
@@ -15,9 +13,9 @@
   "allowScripts": {
     "firebase@12.19.0": true,
     "protobufjs@7.6.6": true,
-    "@firebase/util@1.15.3": true,
     "protobufjs@6.11.6": true,
-    "argon2@0.45.2": true,
-    "@popperjs/core@2.11.8": true
+    "@popperjs/core@2.11.8": true,
+    "@firebase/util@1.15.4": true,
+    "argon2@0.45.3": true
   }
 }
