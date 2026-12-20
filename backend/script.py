@@ -154,38 +154,38 @@ def delete_web_users(web_users_id):
         return jsonify({'message': 'web_users deleted'}), 204
     return jsonify({'message': 'web_users not found'}), 404
 
-@temp.route('/review', methods=['POST'])
-def ADD_TABLE_review():
-    client_ref = db.collection('review')
+@temp.route('/reviews', methods=['POST'])
+def ADD_TABLE_reviews():
+    client_ref = db.collection('reviews')
     id = request.json['id']
     client_ref.document(id).set(request.json)
     return jsonify({"success": True}), 200
 
-@temp.route('/review', methods=['GET'])
-def GET_TABLE_review():
-    review_ref = db.collection('review').stream()
-    review = [{**review.to_dict(), 'id': review.id} for review in review_ref]
-    return jsonify(review)
-@temp.route('/review/<review_id>', methods=['GET'])
-def get_review(review_id):
-    review_ref = db.collection('review').document(review_id).get()
-    if review_ref.exists:
-        return jsonify({**review_ref.to_dict(), 'id': review.id})
-    return jsonify({'message': 'review not found'}), 404
+@temp.route('/reviews', methods=['GET'])
+def GET_TABLE_reviews():
+    reviews_ref = db.collection('reviews').stream()
+    reviews = [{**reviews.to_dict(), 'id': reviews.id} for reviews in reviews_ref]
+    return jsonify(reviews)
+@temp.route('/reviews/<reviews_id>', methods=['GET'])
+def get_reviews(reviews_id):
+    reviews_ref = db.collection('reviews').document(reviews_id).get()
+    if reviews_ref.exists:
+        return jsonify({**reviews_ref.to_dict(), 'id': reviews.id})
+    return jsonify({'message': 'reviews not found'}), 404
 
-@temp.route('/review/<review_id>', methods=['PUT'])
-def update_review(review_id):
-    client_ref = db.collection('review_id')
-    client_ref.document(review_id).update(request.json)
+@temp.route('/reviews/<reviews_id>', methods=['PUT'])
+def update_reviews(reviews_id):
+    client_ref = db.collection('reviews_id')
+    client_ref.document(reviews_id).update(request.json)
     return jsonify({"success": True}), 200
 
-@temp.route('/review/<review_id>', methods=['DELETE'])
-def delete_review(review_id):
-    review_ref = db.collection('review').document(review_id)
-    if review_ref.get().exists:
-        review_ref.delete()
-        return jsonify({'message': 'review deleted'}), 204
-    return jsonify({'message': 'review not found'}), 404
+@temp.route('/reviews/<reviews_id>', methods=['DELETE'])
+def delete_reviews(reviews_id):
+    reviews_ref = db.collection('reviews').document(reviews_id)
+    if reviews_ref.get().exists:
+        reviews_ref.delete()
+        return jsonify({'message': 'reviews deleted'}), 204
+    return jsonify({'message': 'reviews not found'}), 404
 
 # Running all the agents
 @temp.route('/api/mortgage-assessment', methods=['POST'])
