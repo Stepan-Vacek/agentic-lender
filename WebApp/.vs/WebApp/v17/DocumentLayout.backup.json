@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\individualfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\individualfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\auditpack.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\auditpack.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\decision.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\decision.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\aibutton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\aibutton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\bigfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\bigfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\landing.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\landing.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|c:\\users\\stepa\\documents\\.school\\y3s1\\group project\\agentic-lender\\webapp\\webapp\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3E267B2F-906F-90D0-AE30-1D10622C2BD7}|WebApp\\webapp.esproj|solutionrelative:webapp\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,66 +27,41 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "IndividualFile.jsx",
-              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\IndividualFile.jsx",
-              "RelativeDocumentMoniker": "webapp\\src\\IndividualFile.jsx",
-              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\IndividualFile.jsx",
-              "RelativeToolTip": "webapp\\src\\IndividualFile.jsx",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-12-20T17:46:39.745Z",
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\App.css",
+              "RelativeDocumentMoniker": "webapp\\src\\App.css",
+              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\App.css",
+              "RelativeToolTip": "webapp\\src\\App.css",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswD0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-20T19:02:08.762Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AIButton.jsx",
-              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\AIButton.jsx",
-              "RelativeDocumentMoniker": "webapp\\src\\AIButton.jsx",
-              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\AIButton.jsx",
-              "RelativeToolTip": "webapp\\src\\AIButton.jsx",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAUAAAAAAAAAA==",
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\App.jsx",
+              "RelativeDocumentMoniker": "webapp\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\App.jsx",
+              "RelativeToolTip": "webapp\\src\\App.jsx",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAwEgAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-12-20T17:42:14.229Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BigFile.jsx",
-              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\BigFile.jsx",
-              "RelativeDocumentMoniker": "webapp\\src\\BigFile.jsx",
-              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\BigFile.jsx",
-              "RelativeToolTip": "webapp\\src\\BigFile.jsx",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBoAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-12-20T17:35:33.949Z",
+              "WhenOpened": "2026-12-20T18:47:29.031Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AuditPack.jsx",
-              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\AuditPack.jsx",
-              "RelativeDocumentMoniker": "webapp\\src\\AuditPack.jsx",
-              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\AuditPack.jsx",
-              "RelativeToolTip": "webapp\\src\\AuditPack.jsx",
-              "ViewState": "AgIAADUAAAAAAAAAAAAwwEcAAAAXAAAAAAAAAA==",
+              "Title": "Decision.jsx",
+              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\Decision.jsx",
+              "RelativeDocumentMoniker": "webapp\\src\\Decision.jsx",
+              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\Decision.jsx",
+              "RelativeToolTip": "webapp\\src\\Decision.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-12-20T16:37:38.088Z",
+              "WhenOpened": "2026-12-20T18:43:03.622Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Landing.jsx",
-              "DocumentMoniker": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\Landing.jsx",
-              "RelativeDocumentMoniker": "webapp\\src\\Landing.jsx",
-              "ToolTip": "C:\\Users\\stepa\\Documents\\.School\\Y3S1\\Group Project\\agentic-lender\\WebApp\\webapp\\src\\Landing.jsx",
-              "RelativeToolTip": "webapp\\src\\Landing.jsx",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2026-12-20T14:38:53.192Z"
             }
           ]
         }

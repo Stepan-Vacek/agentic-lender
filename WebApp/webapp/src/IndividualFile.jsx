@@ -2,6 +2,7 @@
 import { MyFooter, LogOffHeader } from "./Reusables";
 import BigFile from "./BigFile";
 import AIButton from "./AIButton";
+import Decision from "./Decision";
 import AuditPack from "./AuditPack";
 
 export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating) {
@@ -75,6 +76,7 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
                     <h2 style={{ fontWeight: 'bold' }}>Loan Application Details</h2>
                     <BigFile object={window} />
                     <AIButton user={user} file={window} setGenerating={setGenerating} generating={generating} />
+                    <Decision user={user} file={window} />
                     <AuditPack user={user} file={window} />
                     <button disabled={generating} className="button" className="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
                     <MyFooter />

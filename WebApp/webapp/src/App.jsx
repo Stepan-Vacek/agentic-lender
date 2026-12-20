@@ -57,6 +57,7 @@ export default function App() {
                                     }))
                                     // put the thing back in the database!
                                     let report = data.report.replace("€", "&euro;")
+                                    report = report.replace("'", "\\'")
                                     fetch("/mortgage_records/" + window.id, {
                                         method: 'PUT',
                                         headers: {

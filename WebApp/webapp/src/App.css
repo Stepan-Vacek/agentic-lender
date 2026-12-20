@@ -52,6 +52,66 @@ button {
         border: 2px solid #40B0F5;
     }
 
+#the_buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+#approve_button, #cond_approve_button, #deny_button {
+    width: 300px;
+    height: 50px;
+    padding: 5px;
+    border-radius: 0;
+    border-width: 2px;
+    margin: 2px;
+}
+
+#approve_button {
+    background: limegreen;
+    color: darkgreen;
+    border-color: darkgreen;
+}
+
+    #approve_button:hover {
+        background: springgreen;
+    }
+
+#cond_approve_button {
+    background: orange;
+    color: saddlebrown;
+    border-color: brown
+}
+
+    #cond_approve_button:hover {
+        background: yellow
+    }
+
+#deny_button {
+    background: crimson;
+    color: maroon;
+    border-color: darkred;
+}
+
+    #deny_button:hover {
+        background: red
+    }
+
+#download-link {
+    margin: 10px;
+    padding-top: 10px;
+    text-align: center;
+    outline: 1px solid darkgray;
+    width: 300px;
+    background: cadetblue;
+    color: darkslategray;
+    font-weight: bold;
+    height: 50px;
+    border-radius: 2px;
+}
+
+    #download-link:hover {
+        background: lightblue;
+    }
 
 form {
     padding: 30px;
@@ -268,19 +328,6 @@ footer {
     #breakdown_table tr td {
         padding: 2px 5px 2px 5px;
         border: 1px solid black;
-    }
-
-#download-link {
-    margin: 10px;
-    padding-top: 10px;
-    text-align: center;
-    outline: 1px solid darkgray;
-    width: 300px;
-    height: 50px;
-    border-radius: 2px;
-}
-    #download-link:hover {
-        background: gainsboro;
     }
 
 #stress_sidebar {
