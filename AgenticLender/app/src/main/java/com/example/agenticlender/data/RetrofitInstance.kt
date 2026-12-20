@@ -16,7 +16,7 @@ object RetrofitInstance {
     }
 
     val client = OkHttpClient.Builder()
-        .addInterceptor(BasicAuthInterceptor("api", "Api4us"))
+        .addInterceptor(BasicAuthInterceptor("Get your own login", "Buddy"))
         .build()
 
     val retrofit = Retrofit.Builder()
