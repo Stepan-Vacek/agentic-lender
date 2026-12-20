@@ -10,6 +10,7 @@ export default function LogIn(setName, setPass, name, pass, setSubmit, nameErr, 
         }
     }
 
+
     function handleNameChange(e) {
         setName(e.target.value)
     }

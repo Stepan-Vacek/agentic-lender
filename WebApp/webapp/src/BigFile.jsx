@@ -44,7 +44,7 @@ function BigFile({ object }) {
                     <small>Additional Living Expenses: &euro;{object.living_expenses.toLocaleString()}</small><br></br>
                     <small>Risk Level: {getRisk(dti)}</small>
                 </div>
-                <div class="clears"></div>
+                <div className="clears"></div>
             </div>
         </div>
     );

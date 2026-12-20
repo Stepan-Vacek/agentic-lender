@@ -23,7 +23,7 @@ export function LogOffHeader({ set }) {
                 () => { handleLogOff(set); }
             }>Sign Out</button>
             <h1>* AGENTIC LENDER</h1>
-            <div class="clears"></div>
+            <div className="clears"></div>
         </header>
     )
 }

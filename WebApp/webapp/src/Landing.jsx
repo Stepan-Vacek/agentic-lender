@@ -2,7 +2,7 @@ import { MyFooter, LogOffHeader } from "./Reusables";
 import IndividualFile from "./IndividualFile";
 import { getDTI, getRisk } from "./functions"
 
-export default function Landing(user, setLogged, files, setFiles, window, setWindow, lock, setLock, shock, setShock, staticWindow, setStaticWindow) {
+export default function Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow) {
 
     
     if (window === null) {
@@ -36,11 +36,11 @@ export default function Landing(user, setLogged, files, setFiles, window, setWin
             const dti = getDTI(file);
             const risk = getRisk(dti);
             const trimmed = file.id.slice(0, 6)
-            return (<div key={file.id} class="pipeline_file" style={{ borderLeftColor: colorsDict[risk] }} onClick={() => setWindows(file)}>
+            return (<div key={file.id} className="pipeline_file" style={{ borderLeftColor: colorsDict[risk] }} onClick={() => setWindows(file)}>
                 <h3 style={{ color: 'red', fontWeight: 'bold' }} >{file.status}</h3>
                 <h2>{file.name} [{trimmed}]</h2>
-                <p class="dti" >DTI: {dti}%</p>
-                <p class="risk" style={{ color: colorsDict[risk] }}>Risk: {risk}</p>
+                <p className="dti" >DTI: {dti}%</p>
+                <p className="risk" style={{ color: colorsDict[risk] }}>Risk: {risk}</p>
                 <small>{file.date_filed}</small>
             </div>)
         })
@@ -59,7 +59,7 @@ export default function Landing(user, setLogged, files, setFiles, window, setWin
             </div>
         )
     } else {
-        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged);
+        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user);
     }
 
 }

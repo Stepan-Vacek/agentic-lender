@@ -1,15 +1,52 @@
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import { defineConfig } from 'vite'
+import { defineConfig, loadEnv } from 'vite'
 
-// https://vite.dev/config/
-export default defineConfig({
-    plugins: [react(), tailwindcss()],
-    server: {
-        proxy: {
-            '/client': 'http://localhost:5000',
-            '/mortgage_records': 'http://localhost:5000/',
-            '/web_users': 'http://localhost:5000/'
+import dotenv from 'dotenv';
+dotenv.config();
+
+
+
+export default defineConfig(({ mode }) => {
+
+    const env = loadEnv(mode, process.cwd());
+
+    const apiUsername = `${env.VITE_USERNAME}`;
+    const apiPassword = `${env.VITE_PASSWORD}`;
+
+    return {
+        plugins: [react(), tailwindcss()],
+        base: './',
+        server: {
+            proxy: {
+                '/client': {
+                    target: 'https://api4gpgp.pythonanywhere.com/',
+                    changeOrigin: true,
+                    configure: (proxy, options) => {
+                        const username = apiUsername;
+                        const password = apiPassword;
+                        options.auth = `${username}:${password}`;
+                    },
+                },
+                '/mortgage_records': {
+                    target: 'https://api4gpgp.pythonanywhere.com/',
+                    changeOrigin: true,
+                    configure: (proxy, options) => {
+                        const username = apiUsername;
+                        const password = apiPassword;
+                        options.auth = `${username}:${password}`;
+                    },
+                },
+                '/web_users': {
+                    target: 'https://api4gpgp.pythonanywhere.com/',
+                    changeOrigin: true,
+                    configure: (proxy, options) => {
+                        const username = apiUsername;
+                        const password = apiPassword;
+                        options.auth = `${username}:${password}`;
+                    },
+                }
+            },
         },
-    },
-})
+    }
+});

@@ -1,8 +1,9 @@
 
 import { MyFooter, LogOffHeader } from "./Reusables";
 import BigFile from "./BigFile";
+import AIButton from "./AIButton";
 
-export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged) {
+export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user) {
 
     // Stress Testing related
 
@@ -50,11 +51,11 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
             <LogOffHeader set={setLogged} />
             <div>
                 <div id="stress_sidebar" style={{ width: '0%' }} >
-                    <button type="button" class="closebtn" onClick={closeNav}>&times;</button>
+                    <button type="button" className="closebtn" onClick={closeNav}>&times;</button>
                     <br></br>
                     <h3 style={{ fontWeight: 'bold' }}>Stress Testing Console</h3>
                     <div>
-                        <label for="shock">Interest rate shock (ppi)</label> <br></br>
+                        <label htmlFor="shock">Interest rate shock (ppi)</label> <br></br>
                         <input type="number" placeholder="100" id="shock" name="shock" min="0" max="500" step="10" onChange={handleShockChange}></input>
                         <br></br>
                         <button onClick={(e) => onResetShock(e)}>Reset</button>
@@ -62,12 +63,13 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
                     </div>
                 </div>
                 <section id="center">
-                    <button class="backButton" onClick={
+                    <button className="backButton" onClick={
                         () => { setWindow(null); closeNav(); }
                     }>&larr; Back</button>
                     <h2 style={{ fontWeight: 'bold' }}>Loan Application Details</h2>
                     <BigFile object={window} />
-                    <button class="button" class="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
+                    <AIButton user={user} />
+                    <button className="button" className="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
                     <MyFooter />
                 </section>
             </div>

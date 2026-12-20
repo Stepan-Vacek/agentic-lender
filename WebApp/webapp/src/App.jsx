@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 import './App.css'
 import bcrypt from "bcryptjs";
 import LogIn from "./Login";
@@ -25,8 +25,6 @@ export default function App() {
     const [window, setWindow] = useState(null);
     // current file (immutable)
     const [staticWindow, setStaticWindow] = useState(null);
-    // lock for single load
-    const [lock, setLock] = useState(false);
     // shock (stress test console)
     const [shock, setShock] = useState(null);
 
@@ -79,25 +77,8 @@ export default function App() {
     //    }
     //})
 
-    const getCookie = (name) => {
-        const value = `; ${document.cookie}`;
-        const parts = value.split(`; ${name}=`);
-        if (parts.length === 2) return parts.pop().split(";").shift();
-        return null;
-    };
 
-
-    const firstUpdate = useRef(true);
     useEffect(() => {
-        if (!firstUpdate) {
-            const userCookie = getCookie("user");
-            setSubmit(false);
-            if (userCookie) {
-                alert("Hi!")
-            }
-            firstUpdate.current = false;
-            return;
-        }
         try {
             fetch("/web_users/" + name, { method: 'GET' })
                 .then(response => response.json())
@@ -113,11 +94,6 @@ export default function App() {
                                 "title": data.title,
                                 "type": data.type
                             })
-                            const date = new Date();
-                            date.setTime(date.getTime() + 8 * 60 * 60 * 1000);
-                            let expires = "; expires=" + date.toUTCString();
-                            document.cookie = "user=" + name + expires + "; path=/";
-                            document.cookie = "pass=" + pass + expires + "; path=/";
                             setLogged(true)
                         }
                         else {
@@ -138,6 +114,6 @@ export default function App() {
         return LogIn(setName, setPass, name, pass, setSubmit, nameErr, setNameErr, passErr, setPassErr);
     }
     else {
-        return Landing(user, setLogged, files, setFiles, window, setWindow, lock, setLock, shock, setShock, staticWindow, setStaticWindow);
+        return Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow);
     }
 }
