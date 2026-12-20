@@ -32,9 +32,46 @@ export default function App() {
     // current AI job id (only one in memory at a time; users can't leave page while ai is generating)
     const [jobId, setJobId] = useState("");
 
+    const [ruling, setRuling] = useState("");
+
     function isAssigned(obj) {
         return obj.assigned_broker === user.id;
     }
+
+    useEffect(() => {
+        if (ruling) {
+            try {
+                fetch("/mortgage_records/" + window.id, {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        status: ruling
+                    })
+                }).then(() => {
+                    setWindow(prevWindow => ({
+                        ...prevWindow,
+                        status: ruling
+                    }))
+                    setRuling("")
+                    fetch("/mortgage_records", { method: 'GET' })
+                        .then(response => response.json())
+                        .then(data => {
+                            if (user.type === "broker") {
+                                var filtered = data.filter(isAssigned)
+                                setFiles(filtered)
+                            }
+                            else {
+                                setFiles(data)
+                            }
+                        });
+                })
+            } catch (e) {
+                alert(JSON.stringify(e))
+            }
+        }
+    }, [ruling])
 
     // Effect concerned with generating and setting AI deliberation.
     useEffect(() => {
@@ -70,6 +107,17 @@ export default function App() {
                                     })
                                     setJobId("")
                                     alert("AI Deliberation Complete.")
+                                    fetch("/mortgage_records", { method: 'GET' })
+                                        .then(response => response.json())
+                                        .then(data => {
+                                            if (user.type === "broker") {
+                                                var filtered = data.filter(isAssigned)
+                                                setFiles(filtered)
+                                            }
+                                            else {
+                                                setFiles(data)
+                                            }
+                                        });
                                     // Unlocks all the buttons, the user is free
                                     setGenerating(false);
                                 } else if (data.status === "failed") {
@@ -204,6 +252,6 @@ export default function App() {
         return LogIn(setName, setPass, name, pass, setSubmit, nameErr, setNameErr, passErr, setPassErr);
     }
     else {
-        return Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow, generating, setGenerating);
+        return Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow, generating, setGenerating, setRuling);
     }
 }

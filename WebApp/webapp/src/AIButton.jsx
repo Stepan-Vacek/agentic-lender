@@ -17,7 +17,7 @@ function AIButton({ user, file, setGenerating, generating }) {
         } else if (file.status != "APPLIED") {
             return (
                 <div id="ai_overview_area">
-                    <h2>AI Deliberation Information</h2>
+                    <h2>AI Deliberation</h2>
                     <div>{file.ai_deliberation}</div>
                 </div>
             );

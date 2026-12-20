@@ -5,7 +5,7 @@ import AIButton from "./AIButton";
 import Decision from "./Decision";
 import AuditPack from "./AuditPack";
 
-export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating) {
+export default function IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating, setRuling) {
 
     // Stress Testing related
 
@@ -74,9 +74,10 @@ export default function IndividualFile(window, setWindow, shock, setShock, stati
                         () => { setWindow(null); closeNav(); }
                     }>&larr; Back</button>
                     <h2 style={{ fontWeight: 'bold' }}>Loan Application Details</h2>
+                    <h3><span style={{fontWeight: 'bold'}}>Application status</span>: {window.status}</h3>
                     <BigFile object={window} />
                     <AIButton user={user} file={window} setGenerating={setGenerating} generating={generating} />
-                    <Decision user={user} file={window} />
+                    <Decision user={user} file={window} setRuling={setRuling} />
                     <AuditPack user={user} file={window} />
                     <button disabled={generating} className="button" className="openbtn" style={{ width: '250px' }} onClick={openNav}>Open Stress Testing Console</button>
                     <MyFooter />

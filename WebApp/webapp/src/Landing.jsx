@@ -2,7 +2,7 @@ import { MyFooter, LogOffHeader } from "./Reusables";
 import IndividualFile from "./IndividualFile";
 import { getDTI, getRisk } from "./functions"
 
-export default function Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow, generating, setGenerating) {
+export default function Landing(user, setLogged, files, window, setWindow, shock, setShock, staticWindow, setStaticWindow, generating, setGenerating, setRuling) {
 
     
     if (!window) {
@@ -57,7 +57,7 @@ export default function Landing(user, setLogged, files, window, setWindow, shock
             </div>
         )
     } else {
-        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating);
+        return IndividualFile(window, setWindow, shock, setShock, staticWindow, setLogged, user, generating, setGenerating, setRuling);
     }
 
 }
